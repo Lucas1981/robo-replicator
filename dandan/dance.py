@@ -20,7 +20,7 @@ import time
 from lerobot.motors.feetech import FeetechMotorsBus
 from lerobot.robots.so_follower import SO101Follower, SO101FollowerConfig
 
-PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B42134741-if00"
+PORT = "/dev/serial/by-id/usb-1a86_USB_Single_Serial_5B41532139-if00"
 ROBOT_ID = "jesus_follower"
 FPS = 50
 
